@@ -7,7 +7,7 @@
 ### Chemical Engineering · Scientific Computing
 *Physics in equations. Engineering in code.*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-15354B?style=for-the-badge&logo=vercel&logoColor=white)](https://opedropaulo.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-15354B?style=for-the-badge&logo=vercel&logoColor=white)](https://opedropaulo.vercel.app/?lang=en)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-15354B?style=for-the-badge)](https://www.linkedin.com/in/pedro-paulo-nogueira-mendon%C3%A7a-866821219/)
 [![Lattes CV](https://img.shields.io/badge/Lattes%20CV-15354B?style=for-the-badge)](https://lattes.cnpq.br/7669064116704418)
 [![ORCID](https://img.shields.io/badge/ORCID-15354B?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-4195-8298)
